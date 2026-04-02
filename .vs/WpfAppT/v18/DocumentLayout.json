@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\specialistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:views\\pages\\specialistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\frontpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:views\\pages\\frontpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\customerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:views\\pages\\customerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\wpfappt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:wpfappt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpecialistsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\SpecialistsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\SpecialistsPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\SpecialistsPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\SpecialistsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T12:37:08.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrontPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\FrontPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\FrontPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\FrontPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\FrontPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T12:37:05.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\CustomersPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\CustomersPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\CustomersPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\CustomersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T12:36:50.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WpfAppT.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\WpfAppT.csproj",
+              "RelativeDocumentMoniker": "WpfAppT.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\WpfAppT.csproj",
+              "RelativeToolTip": "WpfAppT.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-01T12:33:29.622Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
