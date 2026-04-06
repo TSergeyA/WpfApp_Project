@@ -320,3 +320,4 @@ C:\Users\User\Desktop\курсачь\obj\Debug\net8.0-windows\refint\WpfAppT.dll
 C:\Users\User\Desktop\курсачь\obj\Debug\net8.0-windows\WpfAppT.pdb
 C:\Users\User\Desktop\курсачь\obj\Debug\net8.0-windows\WpfAppT.genruntimeconfig.cache
 C:\Users\User\Desktop\курсачь\obj\Debug\net8.0-windows\ref\WpfAppT.dll
+C:\Users\User\Desktop\курсачь\obj\Debug\net8.0-windows\WpfAppT.sourcelink.json

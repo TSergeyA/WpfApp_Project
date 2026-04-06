@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\photos\\carspics\\2003_audi_a4_-_china_(49315121827).jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
-      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:photos\\carspics\\2003_audi_a4_-_china_(49315121827).jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\recordspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:views\\pages\\recordspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\recordspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:views\\pages\\recordspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\specialistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -17,6 +21,38 @@
     {
       "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\views\\pages\\customerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:views\\pages\\customerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\models\\carbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:models\\carbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\migrations\\20260219220344_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:migrations\\20260219220344_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\models\\specialist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:models\\specialist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\models\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:models\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\models\\photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|solutionrelative:models\\photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D7D832C0-7D7E-4075-8924-30CA4ED895AD}|WpfAppT.csproj|c:\\users\\user\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\wpfappt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -35,42 +71,57 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "2003_Audi_A4_-_China_(49315121827).jpg",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Photos\\CarsPics\\2003_Audi_A4_-_China_(49315121827).jpg",
-              "RelativeDocumentMoniker": "Photos\\CarsPics\\2003_Audi_A4_-_China_(49315121827).jpg",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Photos\\CarsPics\\2003_Audi_A4_-_China_(49315121827).jpg",
-              "RelativeToolTip": "Photos\\CarsPics\\2003_Audi_A4_-_China_(49315121827).jpg",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-04-01T12:37:13.254Z",
+              "Title": "RecordsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\RecordsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\RecordsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\RecordsPage.xaml.cs*",
+              "RelativeToolTip": "Views\\Pages\\RecordsPage.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:13:37.206Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SpecialistsPage.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\SpecialistsPage.xaml",
-              "RelativeDocumentMoniker": "Views\\Pages\\SpecialistsPage.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\SpecialistsPage.xaml",
-              "RelativeToolTip": "Views\\Pages\\SpecialistsPage.xaml",
+              "Title": "RecordsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\RecordsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\RecordsPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\RecordsPage.xaml*",
+              "RelativeToolTip": "Views\\Pages\\RecordsPage.xaml*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-01T12:37:08.72Z",
+              "WhenOpened": "2026-04-06T10:25:05.585Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FrontPage.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\FrontPage.xaml",
-              "RelativeDocumentMoniker": "Views\\Pages\\FrontPage.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\FrontPage.xaml",
-              "RelativeToolTip": "Views\\Pages\\FrontPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-01T12:37:05.412Z",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T09:56:47.936Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
+              "Title": "20260219220344_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Migrations\\20260219220344_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260219220344_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Migrations\\20260219220344_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260219220344_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:20:19.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "CustomersPage.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\CustomersPage.xaml",
               "RelativeDocumentMoniker": "Views\\Pages\\CustomersPage.xaml",
@@ -82,7 +133,105 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
+              "Title": "CarBrand.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\CarBrand.cs",
+              "RelativeDocumentMoniker": "Models\\CarBrand.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\CarBrand.cs",
+              "RelativeToolTip": "Models\\CarBrand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:33:55.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Models\\Car.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Car.cs",
+              "RelativeToolTip": "Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:32:21.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpecialistsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\SpecialistsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\SpecialistsPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\SpecialistsPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\SpecialistsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T12:37:08.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Photos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Photos.cs",
+              "RelativeDocumentMoniker": "Models\\Photos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Photos.cs",
+              "RelativeToolTip": "Models\\Photos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:35:08.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrontPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\FrontPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\FrontPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Views\\Pages\\FrontPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\FrontPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T12:37:05.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Record.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Record.cs",
+              "RelativeDocumentMoniker": "Models\\Record.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Record.cs",
+              "RelativeToolTip": "Models\\Record.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:33:36.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:34:14.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Specialist.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Specialist.cs",
+              "RelativeDocumentMoniker": "Models\\Specialist.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\Models\\Specialist.cs",
+              "RelativeToolTip": "Models\\Specialist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T18:38:01.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "WpfAppT.csproj",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u044C\\WpfAppT.csproj",
               "RelativeDocumentMoniker": "WpfAppT.csproj",
@@ -90,8 +239,7 @@
               "RelativeToolTip": "WpfAppT.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-01T12:33:29.622Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-01T12:33:29.622Z"
             }
           ]
         }
